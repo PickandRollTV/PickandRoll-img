@@ -18,3 +18,10 @@ Orden de Jaume Salvà (31-10-2026): «Instruccion, baja el texto superior. Usa e
   fotogramas (OCR) y detecta textos fijos; un subagente distinto mira `zona-segura-revision.png` y la portada.
   Con «ZONA SEGURA FALLO» no se sube ni se programa: se vuelve a montar.
 - Las historias promo ya aprobadas por Jaume (funko web y café) no se tocan sin su orden.
+
+## Excepción: historias de noticia (PRT-01 9:16 a pantalla completa)
+
+Jaume Salvà, 01-12-2026: «Todo el texto debe ir más abajo» y, en la tarjeta de decisión, «Sí, texto abajo y publicar».
+Las historias de noticia hechas con `prensa/plantilla-medios/render-prt01-historia.js` llevan el texto abajo (titular
+acaba a 200 px del borde inferior, web y crédito en la última franja, logos desde y 210) y **no pasan**
+`control_zona_segura.py`. La zona segura de arriba sigue valiendo para Reels, Shorts y TikTok con vídeo.
